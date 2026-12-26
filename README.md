@@ -17,3 +17,5 @@ Live at **[banyanblogs.com](https://banyanblogs.com)** — no login walls, no ap
 - **Sitemap:** [banyanblogs.com/sitemap.xml](https://banyanblogs.com/sitemap.xml)
 
 Built with open RSS, public `.json` endpoints, ActivityPub board federation, transparent AutoMod rules, and community post flairs.
+
+Created by **John-Phillip Badohu**.
